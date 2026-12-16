@@ -229,7 +229,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Generated data (reproducible from the seed)
-data/
+data/*
+!data/landing/
 
 # dbt
 dbt/target/

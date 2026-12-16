@@ -1,0 +1,100 @@
+{"vendor_id": "V000001", "vendor_name": "Chang-Fisher", "vendor_country": "IL", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-07-08"}
+{"vendor_id": "V000002", "vendor_name": "Hull-Gallegos", "vendor_country": "QA", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-08-15"}
+{"vendor_id": "V000003", "vendor_name": "Wagner LLC", "vendor_country": "CU", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-29"}
+{"vendor_id": "V000004", "vendor_name": "Archer-Patel", "vendor_country": "MA", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-02-27"}
+{"vendor_id": "V000005", "vendor_name": "Garcia-Jones", "vendor_country": "LA", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-07-03"}
+{"vendor_id": "V000006", "vendor_name": "Garcia, Hamilton and Carr", "vendor_country": "GA", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-07-05"}
+{"vendor_id": "V000007", "vendor_name": "Grimes-Green", "vendor_country": "SY", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-02-06"}
+{"vendor_id": "V000008", "vendor_name": "Larsen, Page and Glover", "vendor_country": "YE", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-26"}
+{"vendor_id": "V000009", "vendor_name": "Clayton-Cook", "vendor_country": "ZA", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-10-01"}
+{"vendor_id": "V000010", "vendor_name": "Lee PLC", "vendor_country": "GN", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-11-08"}
+{"vendor_id": "V000011", "vendor_name": "Pratt Group", "vendor_country": "BW", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-05-05"}
+{"vendor_id": "V000012", "vendor_name": "Bolton, Burns and Turner", "vendor_country": "JP", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-02-18"}
+{"vendor_id": "V000013", "vendor_name": "Cook, Nielsen and Harris", "vendor_country": "UY", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-08-17"}
+{"vendor_id": "V000014", "vendor_name": "Wallace-Carlson", "vendor_country": "MV", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-08-12"}
+{"vendor_id": "V000015", "vendor_name": "Roberts and Sons", "vendor_country": "ER", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-26"}
+{"vendor_id": "V000016", "vendor_name": "Green, Jones and Shelton", "vendor_country": "CO", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-01-16"}
+{"vendor_id": "V000017", "vendor_name": "Villanueva PLC", "vendor_country": "KZ", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-11-22"}
+{"vendor_id": "V000018", "vendor_name": "Warren, Boyd and Young", "vendor_country": "GM", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-08-18"}
+{"vendor_id": "V000019", "vendor_name": "Riley-Hayes", "vendor_country": "HR", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-09-29"}
+{"vendor_id": "V000020", "vendor_name": "Miller-Salazar", "vendor_country": "RU", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-09-02"}
+{"vendor_id": "V000021", "vendor_name": "Bruce-Sanchez", "vendor_country": "ES", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-02-15"}
+{"vendor_id": "V000022", "vendor_name": "Robinson, Norton and Cook", "vendor_country": "BH", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-11-01"}
+{"vendor_id": "V000023", "vendor_name": "Wyatt and Sons", "vendor_country": "BD", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-09-04"}
+{"vendor_id": "V000024", "vendor_name": "Guzman, Jones and Martinez", "vendor_country": "ET", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-11-19"}
+{"vendor_id": "V000025", "vendor_name": "Wilson, Davis and Bass", "vendor_country": "CI", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-24"}
+{"vendor_id": "V000026", "vendor_name": "Lee and Sons", "vendor_country": "VC", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-07-06"}
+{"vendor_id": "V000027", "vendor_name": "Acosta Inc", "vendor_country": "GD", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-07-31"}
+{"vendor_id": "V000028", "vendor_name": "Oliver-Huff", "vendor_country": "BJ", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-01-28"}
+{"vendor_id": "V000029", "vendor_name": "Turner, Graham and Brown", "vendor_country": "PT", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-20"}
+{"vendor_id": "V000030", "vendor_name": "Lyons Group", "vendor_country": "FR", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-05-20"}
+{"vendor_id": "V000031", "vendor_name": "Harrison, Barrera and Hudson", "vendor_country": "MC", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-03-20"}
+{"vendor_id": "V000032", "vendor_name": "Kramer and Sons", "vendor_country": "DK", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-07-25"}
+{"vendor_id": "V000033", "vendor_name": "Wilson-Morse", "vendor_country": "TL", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-01-06"}
+{"vendor_id": "V000034", "vendor_name": "Maldonado-Mccullough", "vendor_country": "SE", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-09-10"}
+{"vendor_id": "V000035", "vendor_name": "Price-Sandoval", "vendor_country": "DE", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-09-26"}
+{"vendor_id": "V000036", "vendor_name": "Ellis Inc", "vendor_country": "LT", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-01-18"}
+{"vendor_id": "V000037", "vendor_name": "Campbell, Allen and Benton", "vendor_country": "MH", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-04-22"}
+{"vendor_id": "V000038", "vendor_name": "Howard, Arroyo and Schultz", "vendor_country": "VN", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-10-05"}
+{"vendor_id": "V000039", "vendor_name": "Hughes-Perry", "vendor_country": "CF", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-01-01"}
+{"vendor_id": "V000040", "vendor_name": "Lee, Cook and Allen", "vendor_country": "DZ", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-05-28"}
+{"vendor_id": "V000041", "vendor_name": "Hutchinson, Carroll and Perry", "vendor_country": "MZ", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-08-09"}
+{"vendor_id": "V000042", "vendor_name": "Barton-Fletcher", "vendor_country": "DM", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-01-25"}
+{"vendor_id": "V000043", "vendor_name": "Miles-Griffin", "vendor_country": "RU", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-08-23"}
+{"vendor_id": "V000044", "vendor_name": "Henson Group", "vendor_country": "LR", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-11-22"}
+{"vendor_id": "V000045", "vendor_name": "Williams-Carson", "vendor_country": "NI", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-08-02"}
+{"vendor_id": "V000046", "vendor_name": "Irwin, Monroe and Anderson", "vendor_country": "AL", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-09-21"}
+{"vendor_id": "V000047", "vendor_name": "Stewart-Lewis", "vendor_country": "VC", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-11-16"}
+{"vendor_id": "V000048", "vendor_name": "Rice, Davis and Wilson", "vendor_country": "CF", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-04-28"}
+{"vendor_id": "V000049", "vendor_name": "Barker-White", "vendor_country": "PY", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-09-01"}
+{"vendor_id": "V000050", "vendor_name": "Johnson Group", "vendor_country": "CI", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-02-21"}
+{"vendor_id": "V000051", "vendor_name": "Meyer, Curtis and Reed", "vendor_country": "DE", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-11-27"}
+{"vendor_id": "V000052", "vendor_name": "Williams and Sons", "vendor_country": "KZ", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-08-05"}
+{"vendor_id": "V000053", "vendor_name": "Potts-Mays", "vendor_country": "BB", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-09-30"}
+{"vendor_id": "V000054", "vendor_name": "Rios, Joseph and Orr", "vendor_country": "DZ", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-05-25"}
+{"vendor_id": "V000055", "vendor_name": "Thompson, Bennett and Carter", "vendor_country": "CU", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-04-16"}
+{"vendor_id": "V000056", "vendor_name": "Morgan-Richardson", "vendor_country": "BW", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-10-30"}
+{"vendor_id": "V000057", "vendor_name": "Johnson, Nelson and Hernandez", "vendor_country": "TV", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-05-21"}
+{"vendor_id": "V000058", "vendor_name": "Hays-Anderson", "vendor_country": "CI", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-10-11"}
+{"vendor_id": "V000059", "vendor_name": "Peck LLC", "vendor_country": "EE", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-10-10"}
+{"vendor_id": "V000060", "vendor_name": "Turner LLC", "vendor_country": "KG", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-02-12"}
+{"vendor_id": "V000061", "vendor_name": "Hoffman Group", "vendor_country": "PY", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-11-23"}
+{"vendor_id": "V000062", "vendor_name": "Martinez-Wilson", "vendor_country": "SB", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-01-15"}
+{"vendor_id": "V000063", "vendor_name": "Rogers-Mcdaniel", "vendor_country": "DE", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-09-01"}
+{"vendor_id": "V000064", "vendor_name": "Bennett, Villegas and Fowler", "vendor_country": "BI", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-03-18"}
+{"vendor_id": "V000065", "vendor_name": "Walker, Cruz and Garcia", "vendor_country": "TH", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-04-23"}
+{"vendor_id": "V000066", "vendor_name": "Mora-Kramer", "vendor_country": "LC", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-03-26"}
+{"vendor_id": "V000067", "vendor_name": "Miller-Robinson", "vendor_country": "IL", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-10-29"}
+{"vendor_id": "V000068", "vendor_name": "Reynolds LLC", "vendor_country": "CI", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-11-16"}
+{"vendor_id": "V000069", "vendor_name": "Johnson, Fox and Goodwin", "vendor_country": "FR", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-07-13"}
+{"vendor_id": "V000070", "vendor_name": "Scott-Davidson", "vendor_country": "GM", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-02-26"}
+{"vendor_id": "V000071", "vendor_name": "Gonzalez Group", "vendor_country": "ML", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-11-18"}
+{"vendor_id": "V000072", "vendor_name": "Garcia PLC", "vendor_country": "RU", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-08-07"}
+{"vendor_id": "V000073", "vendor_name": "Little-Henderson", "vendor_country": "SK", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-09-21"}
+{"vendor_id": "V000074", "vendor_name": "Bass-Bolton", "vendor_country": "ZW", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-03-20"}
+{"vendor_id": "V000075", "vendor_name": "Lynch, Robinson and Peterson", "vendor_country": "AE", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-11-14"}
+{"vendor_id": "V000076", "vendor_name": "Johnson-Hernandez", "vendor_country": "IE", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-11-01"}
+{"vendor_id": "V000077", "vendor_name": "Kirby PLC", "vendor_country": "KE", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-10-02"}
+{"vendor_id": "V000078", "vendor_name": "Jones-Miller", "vendor_country": "BB", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-03-29"}
+{"vendor_id": "V000079", "vendor_name": "Williams Inc", "vendor_country": "PS", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-05-09"}
+{"vendor_id": "V000080", "vendor_name": "Owen Ltd", "vendor_country": "PK", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-07-16"}
+{"vendor_id": "V000081", "vendor_name": "Santana-Shaw", "vendor_country": "TO", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-09-21"}
+{"vendor_id": "V000082", "vendor_name": "Chang, Mooney and Burgess", "vendor_country": "TW", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-04-23"}
+{"vendor_id": "V000083", "vendor_name": "Santana, Butler and Kaufman", "vendor_country": "MW", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-08-16"}
+{"vendor_id": "V000084", "vendor_name": "York Inc", "vendor_country": "KM", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-10-15"}
+{"vendor_id": "V000085", "vendor_name": "Turner PLC", "vendor_country": "IE", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-01-26"}
+{"vendor_id": "V000086", "vendor_name": "Heath-Hahn", "vendor_country": "KI", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-05-30"}
+{"vendor_id": "V000087", "vendor_name": "Brown-Davidson", "vendor_country": "CN", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-04-22"}
+{"vendor_id": "V000088", "vendor_name": "Greer, Brown and Johnson", "vendor_country": "NI", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-07-11"}
+{"vendor_id": "V000089", "vendor_name": "Love, Nunez and Hernandez", "vendor_country": "MH", "vendor_payment_terms_days": 45, "vendor_updated_at": "2026-01-14"}
+{"vendor_id": "V000090", "vendor_name": "Owens, Ellis and Garcia", "vendor_country": "CZ", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-01-13"}
+{"vendor_id": "V000091", "vendor_name": "Williamson, Soto and Garcia", "vendor_country": "SY", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-05-15"}
+{"vendor_id": "V000092", "vendor_name": "Reyes Group", "vendor_country": "CG", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-08-25"}
+{"vendor_id": "V000093", "vendor_name": "Mcdonald, Chen and Morgan", "vendor_country": "CM", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-10-05"}
+{"vendor_id": "V000094", "vendor_name": "Phillips, Sweeney and Mullen", "vendor_country": "MW", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-10-17"}
+{"vendor_id": "V000095", "vendor_name": "Lucero, Martinez and Dalton", "vendor_country": "ET", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-10-31"}
+{"vendor_id": "V000096", "vendor_name": "Wallace-Sherman", "vendor_country": "PH", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-11-03"}
+{"vendor_id": "V000097", "vendor_name": "Jones, Williams and Villa", "vendor_country": "RU", "vendor_payment_terms_days": 30, "vendor_updated_at": "2026-01-11"}
+{"vendor_id": "V000098", "vendor_name": "Estrada, Armstrong and Robinson", "vendor_country": "BW", "vendor_payment_terms_days": 90, "vendor_updated_at": "2026-10-30"}
+{"vendor_id": "V000099", "vendor_name": "Hale, Fisher and Torres", "vendor_country": "CI", "vendor_payment_terms_days": 15, "vendor_updated_at": "2026-06-15"}
+{"vendor_id": "V000100", "vendor_name": "Henderson, Miller and Garcia", "vendor_country": "BI", "vendor_payment_terms_days": 0, "vendor_updated_at": "2026-06-11"}
