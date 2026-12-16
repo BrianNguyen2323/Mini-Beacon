@@ -49,6 +49,8 @@ Built to grasp a better understanding of SAP, SQL, and Python in preparation for
 
 <!-- Commands to generate data, load bronze, run dbt, start Dagster, start the MCP server -->
 
+**_WARNING: The existing data/landing/\*.json files are pregenerated with the Faker seed (0) and injected by hand with intentional dirty lines. Running [generate.py] will overwrite these changes._**
+
 ## Source data
 
 <!-- Table list, columns, grain of each table, master vs. transactional -->
