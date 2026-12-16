@@ -1,5 +1,31 @@
-# Decision to use uv over traditional pip and venv
+## Decision to use uv over traditional pip and venv
 
-- uv is a single tool that covers all the traditional setup of creating and managing the virtual environment, installs packages faster than pip, and has built in lockfile.
-- downside is small eventhough it is a newer tool and may not be fully adopted by some legacy packages
-- If something does break, I can export a requirements.txt and fall back to the traditional pip + venv methods since uv uses the standard pyproject.toml
+---
+
+> uv is a single tool that covers all the traditional setup of creating and managing the virtual environment, installs packages faster than pip, and has built in lockfile.
+
+> downside is small eventhough it is a newer tool and may not be fully adopted by some legacy packages
+
+> If something does break, I can export a requirements.txt and fall back to the traditional pip + venv methods since uv uses the standard pyproject.toml
+
+---
+
+## Decisions on realism in the fake generated data
+
+---
+
+> I could make the data extraction more realistic such as details such as a payment can't happen after the data's extract date. So anything after the extract date should be considered unpaid.
+
+> Keeping things simple some things like the company codes were hard-coded in instead of generating as it would be a small table
+
+> Another detail to keep simplicity was keeping the dates confined to just this year. It may take away from the realism and practice with dbt and SQL later but again it is simple to quickly build this project. Same reasoning falls for vendors being able to change country or terms between batches, and also the multiple lines for invoices.
+
+> I will include late payments or other purposeful injections of dirty rows including duplicate invoice line, NULL vendor_id, and negative amounts, as part of practing dbt.
+
+> For the invoices, I decided to add details for each invoice having multiple lines per invoice to include descriptions of the invoice. I chose to include these to closer simulate what SAP might have. These invoices will be stored on json lines with line numbers per invoice rather than a nested invoice since it would require more work in dbt and with Snowflake needing to flatten the invoice line.
+
+> Payments and Invoices .json files are organized in batches to mirror an API extract by daily batch extractions, rather than just one big .json file
+
+> Currently Payments are per line, not per invoice. So with the generated data one invoice has multiple lines but due to the Faker generated data some amounts on the invoice were paid, in full or partial, and some lines are unpaid. So, it is a bit unrealistic as a company would pay the whole invoice not just one line, or item, at a time. _For now I plan to keep it this way and practice dbt and SQL by handling this known limitation there; however, the data might not be as clean_
+
+---
