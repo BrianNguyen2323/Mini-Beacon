@@ -57,6 +57,48 @@ Built to grasp a better understanding of SAP, SQL, and Python in preparation for
 
 <!-- List each dirty row injected by the generator and which layer/test handles it -->
 
+#### Invoice dirty rows in [invoices_2026-12-12.json](invoices_2026-12-12.json)
+
+> {"invoice_id": "INV9000001", "line_no": 1, "vendor_id": null, "company_code": "1000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Napkins (case)", "amount": "85.00", "currency": "USD", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000002", "line_no": 1, "vendor_id": "V000001", "company_code": "1000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Delivery fee", "amount": "-45.00", "currency": "USD", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000003", "line_no": 1, "vendor_id": "V999999", "company_code": "1000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Trash liners (case)", "amount": "310.00", "currency": "USD", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000004", "line_no": 1, "vendor_id": "V000002", "company_code": "9000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Straws (case)", "amount": "120.00", "currency": "USD", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000005", "line_no": 1, "vendor_id": "V000002", "company_code": "1000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Coffee beans (case)", "amount": "640.00", "currency": "EUR", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000006", "line_no": 1, "vendor_id": "V000003", "company_code": "1000", "invoice_date": "2026-12-12", "due_date": "2026-11-30", "description": "HVAC maintenance", "amount": "900.00", "currency": "USD", "updated_at": "2026-12-12"}
+> {"invoice_id": "INV9000008", "line_no": 1, "vendor_id": "V000002", "company_code": "2000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Paper cups (case)", "amount": "100.00", "currency": "EUR", "updated_at": "2026-12-12"}
+
+- ### Duplicate line in [invoices_2026-12-12.json](invoices_2026-12-12.json)
+    > {"invoice_id": "INV0000013", "line_no": 1, "vendor_id": "V000051", "company_code": "5000", "invoice_date": "2026-12-12", "due_date": "2027-01-11", "description": "Cooking oil (35 lb jug)", "amount": "827.67", "currency": "JPY", "updated_at": "2026-12-12"}
+
+---
+
+#### Invoice dirty rows in [invoices_2026-12-13.json](invoices_2026-12-13.json)
+
+> {"invoice_id": "INV9000007", "line_no": 1, "vendor_id": "V000003", "company_code": "3000", "invoice_date": "2026-12-11", "due_date": "2027-01-10", "description": "Fuel surcharge", "amount": "22.50", "currency": "CAD", "updated_at": "2026-12-11"}
+
+---
+
+#### Invoice dirty row from [invoices_initial.json](invoices_initial.json) and placed into [invoices_2026-12-13.json](invoices_2026-12-13.json) - has changed amount and updated_at date
+
+> {"invoice_id": "INV0000001", "line_no": 1, "vendor_id": "V000100", "company_code": "2000", "invoice_date": "2026-10-13", "due_date": "2026-10-13", "description": "HVAC maintenance", "amount": "200.15", "currency": "EUR", "updated_at": "2026-12-13"}
+
+---
+
+#### Vendors dirty row in [vendors_2026-12-12.json](vendors_2026-12-12.json) has line from [vendors_initial.json](vendors_initial.json) with changed country and updated_at date
+
+> {"vendor_id": "V000001", "vendor_name": "<same name as in your initial file>", "vendor_country": "DE", "vendor_payment_terms_days": 60, "vendor_updated_at": "2026-12-12"}
+
+---
+
+#### Payments dirty row in [payments_12-13.json](payments_12-13.json)
+
+> {"payment_id": "PAY9000001", "invoice_id": "INV9000008", "payment_date": "2026-12-13", "amount_paid": "150.00", "currency": "EUR"}
+> {"payment_id": "PAY9000002", "invoice_id": "INV9999999", "payment_date": "2026-12-13", "amount_paid": "75.00", "currency": "USD"}
+> {"payment_id": "PAY9000003", "invoice_id": "INV9000009", "payment_date": "2026-12-13", "amount_paid": "180.00", "currency": "USD"}
+> {"payment_id": "PAY9000004", "invoice_id": "INV9000007", "payment_date": "2026-12-13", "amount_paid": "-20.00", "currency": "CAD"}
+
+---
+
 ## Data model
 
 <!-- Bronze / silver / gold models, grain of each fact table, dbt lineage screenshot -->
