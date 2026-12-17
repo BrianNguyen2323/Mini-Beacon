@@ -4,7 +4,7 @@ import logging
 from snowflake.connector.errors import ProgrammingError
 
 from config import LANDING_DIR, TABLES
-from db import ensure_table, get_connection, insert_rows
+from db import ensure_table, get_connection, insert_rows, ensure_load_log, get_loaded_files, log_load
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
@@ -33,25 +33,38 @@ def read_rows(path, table):
 def main():
     con = get_connection()
     try:
+        ensure_load_log(con)
         for table in TABLES:
             ensure_table(con, table)
             logger.info("Ensured table %s exists", table)
+            
+        already_loaded = get_loaded_files(con)
 
-        for path in sorted(LANDING_DIR.glob("*/*.json")):
+        for path in sorted(LANDING_DIR.glob("*/*.jsonl")):
             table = path.parent.name
+            batch_id = path.stem.rsplit("_", 1)[-1]
             if table not in TABLES:
                 logger.warning("Skipping %s: unknown folder '%s'", path.name, table)
+                continue
+            if path.name in already_loaded:
+                logger.info("Skipping %s: already loaded", path.name)
                 continue
 
             try:
                 rows = read_rows(path, table)
+
+                con.cursor().execute("BEGIN")               # start a transaction
                 if rows:
                     insert_rows(con, table, rows)
+                log_load(con, path.name, table, batch_id, len(rows), "loaded")
+                con.commit()                                # both saved together
+
                 logger.info("Loaded %d rows from %s into %s", len(rows), path.name, table)
-            except json.JSONDecodeError:
-                logger.exception("Malformed JSON in %s, file skipped", path.name)
-            except ProgrammingError:
-                logger.exception("Snowflake rejected %s, file skipped", path.name)
+
+            except (json.JSONDecodeError, ProgrammingError) as error:
+                con.rollback()                              # undo any partial insert
+                log_load(con, path.name, table, batch_id, 0, "failed", str(error))
+                logger.exception("Failed to load %s", path.name)
     finally:
         con.close()
 

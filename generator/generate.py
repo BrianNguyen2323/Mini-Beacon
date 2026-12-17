@@ -208,15 +208,15 @@ def main():
     invoices = generate_invoices(vendors, COMPANYS, 3000)
     payments = generate_payments(invoices, PAYMENT_TIMING_BUCKETS)
     
-    write_jsonl(vendors, "data/landing/vendors/vendors_initial.json")
+    write_jsonl(vendors, "data/landing/vendors/vendors_initial.jsonl")
 
     invoice_batches = partition_by_date(invoices, lambda inv: inv.invoice_date, WINDOW_START, EXTRACT_DATE)
     for label, batch in invoice_batches.items():
-        write_jsonl(batch, f"data/landing/invoices/invoices_{label}.json")
+        write_jsonl(batch, f"data/landing/invoices/invoices_{label}.jsonl")
 
     payment_batches = partition_by_date(payments, lambda p: p.payment_date, WINDOW_START, EXTRACT_DATE)
     for label, batch in payment_batches.items():
-        write_jsonl(batch, f"data/landing/payments/payments_{label}.json")
+        write_jsonl(batch, f"data/landing/payments/payments_{label}.jsonl")
         
 if __name__ == "__main__":
     main()

@@ -41,3 +41,33 @@ def insert_rows(con, table, rows):
     sql = f"INSERT INTO {table.upper()} ({column_list}) VALUES ({placeholders})"
     with con.cursor() as cur:
         cur.executemany(sql, rows)
+        
+def ensure_load_log(con):
+    """Create the tracking table if it doesn't exist."""
+    with con.cursor() as cur:
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS _LOAD_LOG (
+                file_name       VARCHAR,
+                table_name      VARCHAR,
+                batch_id        VARCHAR,
+                row_count       VARCHAR,
+                status          VARCHAR,
+                error_message   VARCHAR,
+                loaded_at       TIMESTAMP_NTZ DEFAULT CURRENT_TIMESTAMP()
+            )
+        """)
+        
+def get_loaded_files(con):
+    """Return the set of file names already loaded successfully."""
+    with con.cursor() as cur:
+        cur.execute("SELECT DISTINCT file_name FROM _LOAD_LOG WHERE status = 'loaded'")
+        return {row[0] for row in cur.fetchall()}
+
+def log_load(con, file_name, table, batch_id, row_count, status, error_message=None):
+    """Write one row to the load log."""
+    with con.cursor() as cur:
+        cur.execute(
+            "INSERT INTO _LOAD_LOG (file_name, table_name, batch_id, row_count, status, error_message) "
+            "VALUES (%s, %s, %s, %s, %s, %s)",
+            (file_name, table, batch_id, row_count, status, error_message),
+        )
