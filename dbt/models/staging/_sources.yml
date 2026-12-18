@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+    - name: bronze
+      database: MINI_BEACON
+      schema: BRONZE
+      tables:
+          - name: company_codes
+          - name: vendors
+          - name: invoices
+          - name: payments

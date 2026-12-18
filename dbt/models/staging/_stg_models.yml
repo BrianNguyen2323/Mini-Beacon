@@ -1,0 +1,50 @@
+version: 2
+
+models:
+    - name: stg_company_codes
+      description: 'One row per company code (legal entity), cleaned from bronze.'
+      columns:
+          - name: company_code
+            description: 'Four-character SAP-style company code, e.g. 1000.'
+            data_tests:
+                - unique
+                - not_null
+          - name: currency_code
+            description: 'ISO currency code the company code reports in.'
+            data_tests:
+                - not_null
+                - accepted_values:
+                      arguments:
+                          values: ['USD', 'EUR', 'CAD', 'CNY', 'JPY']
+
+    - name: stg_vendors
+      description: 'One row per vendor version (vendor_id + updated_at). A vendor has multiple rows when its details changed.'
+      columns:
+          - name: vendor_id
+            data_tests:
+                - not_null
+
+    - name: stg_invoices
+      description: 'One row per invoice line (invoice_id + line_no). When a line is re-sent, only the latest version by updated_at is kept.'
+      columns:
+          - name: invoice_id
+            data_tests:
+                - not_null
+          - name: line_no
+            data_tests:
+                - not_null
+
+    - name: stg_payments
+      description: 'One row per payment (payment_id). Payments are currently recorded per invoice line.'
+      columns:
+          - name: payment_id
+            data_tests:
+                - unique
+                - not_null
+          - name: invoice_id
+            data_tests:
+                - not_null
+                - relationships:
+                      arguments:
+                          to: ref('stg_invoices')
+                          field: invoice_id
