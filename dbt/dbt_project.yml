@@ -31,3 +31,5 @@ models:
     mini_beacon:
         staging:
             +materialized: view
+        intermediate:
+            +materialized: view

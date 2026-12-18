@@ -1,0 +1,10 @@
+version: 2
+
+models:
+    - name: int_invoice_payments
+      description: 'One row per invoice: billed amount (sum of lines), paid amount (sum of payments), status and timing.'
+      columns:
+          - name: invoice_id
+            data_tests:
+                - unique
+                - not_null
