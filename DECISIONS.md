@@ -29,3 +29,7 @@
 > Currently Payments are per line, not per invoice. So with the generated data one invoice has multiple lines but due to the Faker generated data some amounts on the invoice were paid, in full or partial, and some lines are unpaid. So, it is a bit unrealistic as a company would pay the whole invoice not just one line, or item, at a time. _For now I plan to keep it this way and practice dbt and SQL by handling this known limitation there; however, the data might not be as clean_
 
 ---
+
+## Decisions on Snowflake infastructure
+
+> I considered 3 main key factors for the data warehouse: least-privilege, security, and cost guardrails. When running the initial script in Snowflake I created a role acting as a resource monitor that will notify me, with a 20-credit quota, triggering on 80 percent usage and will suspend at 100%. The main roles, all separated roles, all have least privilege to prevent compromising any data outside of their specified roles. A metric reader can only select from the GOLD table with read only to prevent any writing or deletion. A loader role called transformer is only allowed to build tables in the project database, and both these roles do not run on accountadmin to prevent any unwanted changes.
