@@ -1,0 +1,29 @@
+version: 2
+
+models:
+    - name: dim_company_code
+      description: 'One row per company code (legal entity) with its reporting currency.'
+      columns:
+          - name: company_code
+            description: 'Four-character company code, e.g. 1000.'
+            data_tests:
+                - unique
+                - not_null
+          - name: currency_code
+            description: 'ISO currency code the company code reports in.'
+
+    - name: dim_vendor
+      description: 'One row per vendor version (SCD Type 2), built from stg_vendors. A vendor has multiple rows when its details changed.'
+      columns:
+          - name: vendor_id
+            description: 'Vendor identifier, e.g. V000001. Repeats once per version.'
+            data_tests:
+                - not_null
+          - name: valid_from
+            description: 'Date this version took effect. The first version of each vendor starts at 1900-01-01 so older invoices still match.'
+            data_tests:
+                - not_null
+          - name: valid_to
+            description: 'Date the next version took effect. Null for the current version.'
+          - name: is_current
+            description: "True for the vendor's current version."
