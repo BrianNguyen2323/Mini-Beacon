@@ -27,3 +27,30 @@ models:
             description: 'Date the next version took effect. Null for the current version.'
           - name: is_current
             description: "True for the vendor's current version."
+
+    - name: fct_invoices
+      description: 'One row per invoice: billed and paid amounts, payment status and timing, with the vendor as it was on the invoice date.'
+      columns:
+          - name: invoice_id
+            description: 'Invoice identifier. Unique in this table.'
+            data_tests:
+                - unique
+                - not_null
+          - name: payment_status
+            description: 'unpaid, partial, paid or overpaid.'
+            data_tests:
+                - accepted_values:
+                      arguments:
+                          values: ['unpaid', 'partial', 'paid', 'overpaid']
+          - name: vendor_id
+            description: 'Vendor who sent the invoice.'
+            data_tests:
+                - not_null:
+                      config:
+                          severity: warn
+                - relationships:
+                      arguments:
+                          to: ref('dim_vendor')
+                          field: vendor_id
+                      config:
+                          severity: warn
