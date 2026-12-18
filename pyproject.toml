@@ -3,6 +3,8 @@ name = "mini-beacon"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-snowflake>=1.12.6",
     "faker>=40.69.0",
     "python-dotenv>=1.2.4",
     "snowflake-connector-python>=5.4.0",
