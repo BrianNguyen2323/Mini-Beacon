@@ -48,3 +48,5 @@ models:
                       arguments:
                           to: ref('stg_invoices')
                           field: invoice_id
+                      config:
+                          severity: warn

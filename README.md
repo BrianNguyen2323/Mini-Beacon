@@ -103,7 +103,41 @@ Built to grasp a better understanding of SAP, SQL, and Python in preparation for
 
 ## Data model
 
-<!-- Bronze / silver / gold models, grain of each fact table, dbt lineage screenshot -->
+![dbt lineage graph](docs/images/dbt_lineage.png)
+
+### Gold layer
+
+Gold tables live in `MINI_BEACON.GOLD` and are the only tables the MCP server can read.
+
+| Model              | Grain                                   | Purpose                                                                                      |
+| ------------------ | --------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `dim_company_code` | One row per company code                | Legal entities and the currency each reports in                                              |
+| `dim_vendor`       | One row per vendor version (SCD Type 2) | Vendor details over time, so invoices match the vendor as it was on the invoice date         |
+| `fct_invoices`     | One row per invoice                     | Billed and paid amounts, payment status and timing, enriched with vendor and company details |
+
+#### Key columns
+
+**`dim_vendor`**
+
+- `vendor_id`: vendor identifier; repeats once per version
+- `valid_from`: date this version took effect (the first version starts at 1900-01-01 so older invoices still match)
+- `valid_to`: date the next version took effect; null for the current version
+- `is_current`: true for the vendor's current version
+
+**`fct_invoices`**
+
+- `invoice_id`: unique invoice identifier
+- `vendor_name`, `vendor_country`: vendor details as of the invoice date (as-of join to `dim_vendor`)
+- `invoice_amount`: sum of the invoice's lines
+- `amount_paid`: sum of payments applied to the invoice
+- `open_balance`: invoice amount minus amount paid
+- `payment_status`: `unpaid`, `partial`, `paid` or `overpaid`
+- `days_to_pay`: days from invoice date to final payment, for fully paid invoices only
+- `invoice_month`: month of the invoice date, used for time-based metrics
+
+#### How the layers connect
+
+Bronze (raw loads) → Silver (`stg_*` cleans and dedups each source; `int_invoice_payments` aggregates lines and payments to one row per invoice before joining, to avoid fan-out) → Gold (dimensions and the invoice fact).
 
 ## Metrics
 
@@ -132,8 +166,8 @@ Key decisions and their trade-offs are recorded in [DECISIONS.md](DECISIONS.md).
 ## Project status
 
 - [x] Phase 0: Data design and generator
-- [ ] Phase 1: Python ingestion into bronze
-- [ ] Phase 2: dbt medallion models, tests and docs
+- [x] Phase 1: Python ingestion into bronze
+- [x] Phase 2: dbt medallion models, tests and docs
 - [ ] Phase 3: Dagster orchestration
 - [ ] Phase 4: MCP server with governed metrics
 - [ ] Phase 5: CI and engineering practices
